@@ -1,0 +1,15 @@
+/build/
+/build-*/
+/outputs/
+*.mod
+*.o
+*.so
+*.so.*
+*.dylib
+*.py[cod]
+__pycache__/
+.DS_Store
+.venv/
+dist/
+*.egg-info/
+zeta_gl_*
