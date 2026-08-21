@@ -115,4 +115,8 @@ if(BUILD_TESTING)
             --dd-workers 1)
     set_tests_properties(spectrum_dd_smoke PROPERTIES
         PASS_REGULAR_EXPRESSION "DDFUN enabled")
+    add_test(NAME spd_coupled_reference
+        COMMAND ${CMAKE_COMMAND}
+            -DSPECTRUM_EXECUTABLE=$<TARGET_FILE:luscherology_spectrum>
+            -P ${CMAKE_CURRENT_SOURCE_DIR}/cmake/test_spd_spectrum.cmake)
 endif()
